@@ -7,7 +7,7 @@
 ## Sveučilište u Zagrebu
 ## Fakultet elektrotehnike i računarstva
 # MenZg
-****
+
 ## **Grupa**
 **<G07.1>**
 ## **Ime tima: ""**
