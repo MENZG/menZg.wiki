@@ -7,21 +7,21 @@
 ## Sveučilište u Zagrebu
 ## Fakultet elektrotehnike i računarstva
 # MenZg
+****
+##### **Grupa**
+**<G07.1>**
+##### **Ime tima: ""**
+##### **Članovi tima:**
 
-##### Grupa
-<G07.1>
-##### Ime tima: ""
-##### Članovi tima:
+* **Nikola Bačić - voditelj**
+* **Valentin Đaković**
+* **Antea Knezović**
+* **Eugen Kozomara**
+* **Niko Rimac**
+* **Karla Sikavica**
+* **Blaž Stužić** 
 
-* Nikola Bačić - voditelj
-* Valentin Đaković
-* Antea Knezović
-* Eugen Kozomara
-* Niko Rimac
-* Karla Sikavica
-* Blaž Stužić 
-
-##### Nastavnik: Vlado Sruk
+##### **Nastavnik: Vlado Sruk**
 
 
 
