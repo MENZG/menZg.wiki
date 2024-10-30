@@ -1,4 +1,4 @@
-> Dobrodošli na Ime Grupe GitHub Wiki gdje se nalazi projektna dokumentacija o MenZg web aplikaciji.
+> Dobrodošli na Oceanovih 7 GitHub Wiki gdje se nalazi projektna dokumentacija o MenZg web aplikaciji.
 >
 > U nastavku se nalazi predložak dokumentacije pisane u Wiki. 
 > 
@@ -10,7 +10,7 @@
 
 ## **Grupa**
 **<G07.1>**
-## **Ime tima: ""**
+## **Ime tima: Oceanovih 7**
 ## **Članovi tima:**
 
 * **Nikola Bačić - voditelj**
