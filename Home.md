@@ -21,8 +21,10 @@
 * **Karla Sikavica**
 * **Blaž Stužić** 
 
-## **Nastavnici: Vlado Sruk**
-               **Alan Jović**
+## **Nastavnici:**
+* **Izv. prof Vlado Struk**
+* **Izv. prof Alan Jović**
+            
 
 
 
