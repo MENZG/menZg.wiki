@@ -8,10 +8,10 @@
 ## Fakultet elektrotehnike i računarstva
 # MenZg
 ****
-##### **Grupa**
+## **Grupa**
 **<G07.1>**
-##### **Ime tima: ""**
-##### **Članovi tima:**
+## **Ime tima: ""**
+## **Članovi tima:**
 
 * **Nikola Bačić - voditelj**
 * **Valentin Đaković**
@@ -21,7 +21,8 @@
 * **Karla Sikavica**
 * **Blaž Stužić** 
 
-##### **Nastavnik: Vlado Sruk**
+## **Nastavnici: Vlado Sruk
+                 Alan Jović**
 
 
 
