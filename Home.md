@@ -21,8 +21,8 @@
 * **Karla Sikavica**
 * **Blaž Stužić** 
 
-## **Nastavnici: Vlado Sruk
-                 Alan Jović**
+## **Nastavnici: Vlado Sruk**
+               **Alan Jović**
 
 
 
