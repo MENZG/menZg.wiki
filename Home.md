@@ -6,10 +6,20 @@
 # Programsko inženjerstvo ak.god 2024./2025
 ## Sveučilište u Zagrebu
 ## Fakultet elektrotehnike i računarstva
-# Naziv projekta
+# MenZg
 
-##### Tim: <TG07.1>
-##### Ime tima
+##### Grupa
+<G07.1>
+##### Ime tima: ""
+##### Članovi tima:
+
+* Nikola Bačić - voditelj
+* Valentin Đaković
+* Antea Knezović
+* Eugen Kozomara
+* Niko Rimac
+* Karla Sikavica
+* Blaž Stužić 
 
 ##### Nastavnik: Vlado Sruk
 
