@@ -22,7 +22,7 @@
 * **Blaž Stužić** 
 
 ## **Nastavnici:**
-* **Izv. prof Vlado Struk**
+* **Izv. prof Vlado Sruk**
 * **Izv. prof Alan Jović**
             
 
