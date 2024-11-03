@@ -1,7 +1,7 @@
 | Rev. | Opis promjene/dodatka | Autori  | Datum      |
 | ---- |:--------------------- |:------- |:---------- |
 |  0.1 | Napravljen predložak  |Eugen Kozomara| 30.10.2024 |
-|  0.2 |                       |         |            |
+|  0.2 | Osvježen prikaz aktivnosti grupe |Eugen Kozomara| 3.11.2024 |
 |      |                       |         |            |
 
 
