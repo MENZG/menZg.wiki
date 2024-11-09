@@ -1,6 +1,6 @@
 > Dobrodošli na Oceanovih 7 GitHub Wiki gdje se nalazi projektna dokumentacija o MenZg web aplikaciji.
 >
-> U nastavku se nalazi predložak dokumentacije pisane u Wiki. 
+> U nastavku možete vidjeti sve važne informacije o MenZg projektu. 
 > 
 
 # Programsko inženjerstvo ak.god 2024./2025
