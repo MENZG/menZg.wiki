@@ -6,8 +6,11 @@
 |  0.4 | Napravljen i opisan dijagram baze podataka | Eugen Kozomara, Antea Knezović| 10.11.2024|
 |  0.5 | Postavljeni i opisani UseCase dijagrami, definirani nefunkcionalni zahtjevi| Eugen Kozomara| 11.11.2024|
 |  0.6 | Postavljeni funkcionalni zahtjevi i nefunkcionalni zahtjevi | Eugen Kozomara| 12.11.2024|
-|  0.7 | Opisana baza podataka i opisani obrasci upotrebe | Eugen Kozomara| 14.11.2024|
-|  0.8 | Postavljeni sekvencijski dijagrami, dijagram razreda i opisana arhitektura sustava| Eugen Kozomara, Valentin Đaković, Antea Knezović| 15.11.2024|
+|  0.7 | Opisana baza podataka i opisani obrasci upotrebe | Eugen Kozomara| 13.11.2024|
+|  0.8 | Detaljno opisana arhitektura sustava| Eugen Kozomara| 14.11.2024|
+|  0.9 | Postavljeni sekvencijski dijagrami, dijagram razreda | Eugen Kozomara, Valentin Đaković, Antea Knezović| 15.11.2024|
+|  1.0 | Dovršavanje dokumentacije za prvu predaju | Svi članovi razvojnog tima | 15.11.2024|
+|  1.1 | Dodane nove stranice dokumentacije po predlošku | Eugen Kozomara| 18.12.2024|
 
 
 
