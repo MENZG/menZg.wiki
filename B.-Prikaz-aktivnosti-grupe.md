@@ -101,36 +101,36 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 
 _**Kontinuirano osvježavanje**_
 
-Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
-aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu komponentu, možete oblikovati tablicu ili ispisati za svaku osobu.
-
-* Upravljanje projektom
-* Opis projektnog zadatka
-* Funkcionalni zahtjevi
-* Opis pojedinih obrazaca
-* Dijagram obrazaca
-* Sekvencijski dijagrami
-* Opis ostalih zahtjeva
-* Arhitektura i dizajn sustava
-* Baza podataka
-* Dijagram razreda
-* Dijagram stanja
-* Dijagram aktivnosti
-* Dijagram komponenti
-* Korištene tehnologije i alati
-* Ispitivanje programskog rješenja
-* Dijagram razmještaja
-* Upute za puštanje u pogon
-* Dnevnik sastajanja
-* Zaključak i budući rad
-* Popis literature
-* Dodatne stavke kako ste podijelili
-* izradu aplikacije
-* npr. izrada početne stranice
-* izrada baze podataka
-* spajanje s bazom podataka
-* izrada prezentacije
-
+U tablici aktivnosti nalazi se procijenjen broj sati koji su članovi projektnog tima proveli u izgradnji određenih dijelova sustava.
+|  | **Nikola Bačić** | **Valentin Đaković** | **Eugen Kozomara** | **Antea Knezović** | **Niko Rimac** | **Karla Sikavica** | **Blaž Stužić** |
+|---|---|---|---|---|---|---|---|
+| **Upravljanje projektom** |  |  |  |  |  |  |  |
+| **Opis projektnog zadatka** |  |  |  |  |  |  |  |
+| **Funkcionalni zahtjevi** |  |  |  |  |  |  |  |
+| **Opis ostalih zahtjeva** |  |  |  |  |  |  |  |
+| **Dijagrami obrazaca uporabe** |  |  |  |  |  |  |  |
+| **Opis obrazaca uporabe** |  |  |  |  |  |  |  |
+| **Sekvencijski dijagrami** |  |  |  |  |  |  |  |
+| **Arhitektura i dizajn sustava** |  |  |  |  |  |  |  |
+| **Opis baze podataka** |  |  |  |  |  |  |  |
+| **Implementacija baze podataka** |  |  |  |  |  |  |  |
+| **Implementacija poslužiteljske strane** |  |  |  |  |  |  |  |
+| **Dizajniranje korisničkog sučelja** |  |  |  |  |  |  |  |
+| **Implementacija klijentske strane** |  |  |  |  |  |  |  |
+| **Dijagram razreda** |  |  |  |  |  |  |  |
+| **Puštanje u pogon** |  |  |  |  |  |  |  |
+| **Dijagram stanja** |  |  |  |  |  |  |  |
+| **Dijagram aktivnosti** |  |  |  |  |  |  |  |
+| **Dijagram komponenti** |  |  |  |  |  |  |  |
+| **Ispitivanje programskog rješenja** |  |  |  |  |  |  |  |
+| **Dijagram razmještaja** |  |  |  |  |  |  |  |
+| **Upute za puštanje u pogon** |  |  |  |  |  |  |  |
+| **Popis tehnologija** |  |  |  |  |  |  |  |
+| **Dnevnik sastajanja i plan rada** |  |  |  |  |  |  |  |
+| **Zaključak i budući rad** |  |  |  |  |  |  |  |
+| **Istraživanje tehnologija** |  |  |  |  |  |  |  |
+| - | - | - | - | - | - | - | - |
+| **Ukupno (1. ciklus)** |  |  |  |  |  |  |  |
 
 # Dijagram pregleda promjena 
 
