@@ -8,3 +8,4 @@ Popisati sve reference i literaturu koja je pomogla pri ostvarivanju projekta.
 6. Astah Community, http://astah.net/editions/uml-new
 7. IntelliJ IDEA, https://www.jetbrains.com/idea/
 8. Visual studio code, https://code.visualstudio.com/
+9. MUX video encoder, https://www.mux.com/encoding
