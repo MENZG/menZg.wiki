@@ -11,7 +11,8 @@
 |  0.9 | Postavljeni sekvencijski dijagrami, dijagram razreda | Eugen Kozomara, Valentin Đaković, Antea Knezović| 15.11.2024|
 |  1.0 | Dovršavanje dokumentacije za prvu predaju | Svi članovi razvojnog tima | 15.11.2024|
 |  1.1 | Dodane nove stranice dokumentacije po predlošku | Eugen Kozomara| 18.12.2024|
-|  1.2 | Dodan i opisan dijagram aktivnosti | Eugen Kozomara| 19.12.2024|
+|  1.2 | Dovršene stranice 7 i 9 | Eugen Kozomara| 17.1.2025|
+|  1.3 | Dodan i opisan dijagram aktivnosti | Eugen Kozomara| 19.1.2025|
 
 
 
