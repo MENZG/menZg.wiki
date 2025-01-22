@@ -104,33 +104,32 @@ _**Kontinuirano osvježavanje**_
 U tablici aktivnosti nalazi se procijenjen broj sati koji su članovi projektnog tima proveli u izgradnji određenih dijelova sustava.
 |  | **Nikola Bačić** | **Valentin Đaković** | **Eugen Kozomara** | **Antea Knezović** | **Niko Rimac** | **Karla Sikavica** | **Blaž Stužić** |
 |---|---|---|---|---|---|---|---|
-| **Upravljanje projektom** |  |  |  |  |  |  |  |
-| **Opis projektnog zadatka** |  |  |  |  |  |  |  |
-| **Funkcionalni zahtjevi** |  |  |  |  |  |  |  |
-| **Opis ostalih zahtjeva** |  |  |  |  |  |  |  |
-| **Dijagrami obrazaca uporabe** |  |  |  |  |  |  |  |
-| **Opis obrazaca uporabe** |  |  |  |  |  |  |  |
-| **Sekvencijski dijagrami** |  |  |  |  |  |  |  |
-| **Arhitektura i dizajn sustava** |  |  |  |  |  |  |  |
-| **Opis baze podataka** |  |  |  |  |  |  |  |
-| **Implementacija baze podataka** |  |  |  |  |  |  |  |
-| **Implementacija poslužiteljske strane** |  |  |  |  |  |  |  |
-| **Dizajniranje korisničkog sučelja** |  |  |  |  |  |  |  |
-| **Implementacija klijentske strane** |  |  |  |  |  |  |  |
-| **Dijagram razreda** |  |  |  |  |  |  |  |
-| **Puštanje u pogon** |  |  |  |  |  |  |  |
-| **Dijagram stanja** |  |  |  |  |  |  |  |
-| **Dijagram aktivnosti** |  |  |  |  |  |  |  |
-| **Dijagram komponenti** |  |  |  |  |  |  |  |
-| **Ispitivanje programskog rješenja** |  |  |  |  |  |  |  |
-| **Dijagram razmještaja** |  |  |  |  |  |  |  |
-| **Upute za puštanje u pogon** |  |  |  |  |  |  |  |
-| **Popis tehnologija** |  |  |  |  |  |  |  |
-| **Dnevnik sastajanja i plan rada** |  |  |  |  |  |  |  |
-| **Zaključak i budući rad** |  |  |  |  |  |  |  |
-| **Istraživanje tehnologija** |  |  |  |  |  |  |  |
-| - | - | - | - | - | - | - | - |
-| **Ukupno (1. ciklus)** |  |  |  |  |  |  |  |
+| **Upravljanje projektom** | 50 |  |  |  |  |  |  |
+| **Opis projektnog zadatka** | 5 |  | 7 |  |  |  |  |
+| **Funkcionalni zahtjevi** |  | 3 | 10 | 3 | 2 | 2 | 2 |
+| **Opis ostalih zahtjeva** |  |  | 4 |  |  |  |  |
+| **Dijagrami obrazaca uporabe** |  |  | 15 |  |  |  |  |
+| **Opis obrazaca uporabe** |  |  | 5 |  |  |  |  |
+| **Sekvencijski dijagrami** |  | 5 | 5 |  |  |  |  |
+| **Arhitektura i dizajn sustava** | 6 | 2 | 5 | 4 | 4 | 3 | 3 |
+| **Opis baze podataka** | 10 |  | 5 | 10 |  |  |  |
+| **Implementacija baze podataka** | 10 |  |  | 15 |  |  |  |
+| **Implementacija poslužiteljske strane** | 80 | 10 |  | 10 | 5 | 5 | 70 |
+| **Dizajniranje korisničkog sučelja** | 5 |  |  | 5 | 10 | 20 |  |
+| **Implementacija klijentske strane** | 5 | 7 |  |  | 50 | 60 |  |
+| **Dijagram razreda** |  |  | 5 | 5 |  |  |  |
+| **Puštanje u pogon** | 7 | 20 |  |  |  |  |  |
+| **Dijagram stanja** |  |  | 8 |  |  |  |  |
+| **Dijagram aktivnosti** |  |  | 4 |  |  |  |  |
+| **Dijagram komponenti** |  |  | 8 |  |  |  |  |
+| **Ispitivanje programskog rješenja** |  |  | 15 |  |  |  |  |
+| **Dijagram razmještaja** |  |  | 7 |  |  |  |  |
+| **Upute za puštanje u pogon** |  | 5 | 5 |  |  |  |  |
+| **Popis tehnologija** |  |  | 7 |  |  |  |  |
+| **Dnevnik sastajanja i plan rada** | 2 |  | 10 |  |  |  |  |
+| **Zaključak i budući rad** |  |  | 4 |  |  |  |  |
+| **Istraživanje tehnologija** | 30 | 20 | 15 | 20 | 20 | 20 | 30 |
+
 
 # Dijagram pregleda promjena 
 
