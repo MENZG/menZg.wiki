@@ -10,7 +10,7 @@
 
 ## **Grupa**
 **<G07.1>**
-## **Ime tima: Oceanovih 7**
+## **Ime tima: Bačićeva djeca**
 ## **Članovi tima:**
 
 * **Nikola Bačić - voditelj**
