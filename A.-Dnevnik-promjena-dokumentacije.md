@@ -13,7 +13,8 @@
 |  1.1 | Dodane nove stranice dokumentacije po predlošku | Eugen Kozomara| 18.12.2024|
 |  1.2 | Dovršene stranice 7 i 9 | Eugen Kozomara| 17.1.2025|
 |  1.3 | Dodan i opisan dijagram aktivnosti | Eugen Kozomara| 19.1.2025|
-|  1.4 | Ispitivanje komponenti i cjelokupnog sustava | Eugen Kozomara| 21.1.2025|
+|  1.4 | Dodan dijagram stanja i dijagram komponenti | Eugen Kozomara| 20.1.2025|
+|  1.5 | Ispitivanje komponenti i cjelokupnog sustava | Eugen Kozomara| 21.1.2025|
 
 
 
