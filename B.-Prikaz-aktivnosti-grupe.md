@@ -132,7 +132,6 @@ U tablici aktivnosti nalazi se procijenjen broj sati koji su članovi projektnog
 
 # Dijagram pregleda promjena 
 
-![Graf contributorsa](https://github.com/MENZG/menZg/blob/main/Dokumentacija/Contributors.png)
+![Contributors](https://github.com/user-attachments/assets/b7d5e215-ac6d-463d-ab74-14f0b4e25d7d)
 
-![Contributors](https://github.com/user-attachments/assets/5ff2bd46-cc58-4fda-8bf7-fdbfb3bcd94e)
 
