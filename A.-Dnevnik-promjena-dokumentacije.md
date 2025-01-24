@@ -15,6 +15,10 @@
 |  1.3 | Dodan i opisan dijagram aktivnosti | Eugen Kozomara| 19.1.2025|
 |  1.4 | Dodan dijagram stanja i dijagram komponenti | Eugen Kozomara| 20.1.2025|
 |  1.5 | Ispitivanje komponenti i cjelokupnog sustava | Eugen Kozomara| 21.1.2025|
+|  1.6 | Dodan dijagram sadržaja i njegov opis| Eugen Kozomara| 22.1.2025|
+|  1.7 | Osvježavanje dnevnika aktivnosti i dodavanje grafa commitova | Eugen Kozomara| 23.1.2025|
+|  1.7 | Dodavanje uputa za puštanje u ponog| Eugen Kozomara| 24.1.2025|
+|  2.0 | Dovršavanje dokumentacije za finalnu predaju | Svi članovi razvojnog tima| 24.1.2025|
 
 
 
