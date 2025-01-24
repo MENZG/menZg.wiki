@@ -1,8 +1,5 @@
 #Dnevnik sastajanja
-_**Kontinuirano osvježavanje**_
 
-U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja/tjedni izvještaj aktivnosti prema predlošku.
-Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduženja s tjednih sastanaka.
 1. sastanak
 * Datum: 15. listopada 2024.
 * Prisustvovali: N.Bačić, V.Đaković, A.Knezović, E.Kozomara, N.Rimac, K.Sikavica i B.Stužić
@@ -55,51 +52,53 @@ Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduže
 >> * Definiranje funkcionalnosti koje će biti uključene u prvu predaju
 
 8. sastanak
-* Datum: 15. studenog 2024.
+* Datum: 15. prosinca 2024.
 * Prisustvovali: N.Bačić, V.Đaković, A.Knezović, E.Kozomara, N.Rimac, K.Sikavica i B.Stužić
 * Teme sastanka:
->> * Dovršavanje aplikacije i dokumentacije za prvu predaju
+>> * Rasprava o prioritetima za implementaciju funkcionalnosti
+>> * Odlučeno je da se prvo implementira sustav za prikaz dnevnih jelovnika i radnog vremena
+>> * Planiranje dodavanja mogućnosti administriranja korisnika za kasniju fazu razvoja
 
+9. sastanak
+* Datum: 28. prosinca 2024.
+* Prisustvovali: N.Bačić, V.Đaković, A.Knezović, E.Kozomara, N.Rimac, K.Sikavica i B.Stužić
+* Teme sastanka:
+>> * Rasprava o tehničkim rješenjima za integraciju live kamera u aplikaciju
+>> * Pregled dostupnih servisa za video streaming i odabir rješenja prilagođenog aplikaciji
+>> * Dogovor o načinu autentifikacije korisnika prilikom pristupa live streamovima
 
+10. sastanak
+* Datum: 3. siječnja 2025.
+* Prisustvovali: N.Bačić, V.Đaković, A.Knezović, E.Kozomara, N.Rimac, K.Sikavica i B.Stužić
+* Teme sastanka:
+>> * Planiranje migracije baze podataka s H2 na PostgreSQL
+>> * Dogovor o zadržavanju trenutne strukture podataka i testiranju kompatibilnosti
+>> * Raspodjela zadataka za izradu migracijskih skripti i testiranje performansi
 
+11. sastanak
+* Datum: 5. siječnja 2025.
+* Prisustvovali: N.Bačić, V.Đaković, A.Knezović, E.Kozomara, N.Rimac, K.Sikavica i B.Stužić
+* Teme sastanka:
+>> * Definiranje administratorskih ovlasti za blokiranje i brisanje korisnika
+>> * Implementacija dodatnih sigurnosnih mehanizama za ovlasti administratora
+>> * Odlučeno je da se blokiranje korisnika provede putem promjene statusa u bazi, dok brisanje zahtijeva potvrdu
 
+12. sastanak
+* Datum: 15. siječnja 2025.
+* Prisustvovali: N.Bačić, V.Đaković, A.Knezović, E.Kozomara, N.Rimac, K.Sikavica i B.Stužić
+* Teme sastanka:
+>> * Planiranje implementacije ovlasti djelatnika za uređivanje radnog vremena i jelovnika
+>> * Diskusija o izradi jednostavnog korisničkog sučelja za djelatnike
+>> * Dogovor o API endpointima za ažuriranje podataka i testiranju povezanosti s bazom
 
-# Plan rada
-> Tablični/Gantt/Kanban prikaz 
-> * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
-> * Uključuje akronime angažiranih članova tima
-Teme sastanka:
->> * Pregled trenutne verzije aplikacije
->> * Priprema prezentacije za 6. laboratorijsku vježbu   
-
-
-
-# Plan rada
-> Tablični/Gantt/Kanban prikaz 
-> * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
-> * Uključuje akronime angažiranih članova tima
-> TODO: primjer
+3. sastanak
+* Datum: 24. siječnja 2025.
+* Prisustvovali: N.Bačić, V.Đaković, A.Knezović, E.Kozomara, N.Rimac, K.Sikavica i B.Stužić
+* Teme sastanka:
+>> * Dovršavanje aplikacije i dokumentacije za finalnu predaju
 
 # Tablica aktivnosti
 
-_**Kontinuirano osvježavanje**_
-
-Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
-aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu komponentu, možete oblikovati tablicu ili ispisati za svaku osobu.
-
-* Upravljanje projektom
-* Opis projektnog zadatka
-* Funkcionalni zahtjevi
-* Opis pojedinih obrazaca
-* Dijagram obrazaca
-* Sekvencijski dijagrami
-* Opis ostalih zahtjeva
-* Arhitektura i dizajn sustava
-> TODO: primjer
-
-# Tablica aktivnosti
-
-_**Kontinuirano osvježavanje**_
 
 U tablici aktivnosti nalazi se procijenjen broj sati koji su članovi projektnog tima proveli u izgradnji određenih dijelova sustava.
 |  | **Nikola Bačić** | **Valentin Đaković** | **Eugen Kozomara** | **Antea Knezović** | **Niko Rimac** | **Karla Sikavica** | **Blaž Stužić** |
@@ -133,14 +132,4 @@ U tablici aktivnosti nalazi se procijenjen broj sati koji su članovi projektnog
 
 # Dijagram pregleda promjena 
 
-Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju
-projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami
-za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom
-na stavku Contributors.
-
-# Kjučni izazovi i rješenja
-
-* Zaključno
-* Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi).
-* Rješenja: Način na koji su izazovi riješeni, kao i naučene lekcije koje su doprinijele napretku tima.
-
+![Graf contributorsa](https://github.com/MENZG/menZg/blob/main/Dokumentacija/Contributors.png)
