@@ -1,4 +1,4 @@
-> Dobrodošli na Oceanovih 7 GitHub Wiki gdje se nalazi projektna dokumentacija o MenZg web aplikaciji.
+> Dobrodošli na MenZg GitHub Wiki gdje se nalazi projektna dokumentacija o MenZg web aplikaciji.
 >
 > U nastavku možete vidjeti sve važne informacije o MenZg projektu. 
 > 
